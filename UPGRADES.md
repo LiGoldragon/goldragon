@@ -4,6 +4,16 @@ Every authored user gains the final synchronization vector. li declares only Cod
 
 # Upgrades
 
+## Horizon 0.27: installed parts belong to the computer
+
+Only ouranos declares the AX211 Bluetooth part for which its previous metal
+configuration enabled Linux firmware. No other computer inherits that part
+from a model. None of the ten machines supplies a separate processor-family
+override; known model identities retain their processor, and an anonymous
+installer does not guess one from its architecture. The declared resume
+target and offset are unchanged. Only use the completed 0.27 producer and
+matching Lojix reader; neither hardware preview is a deployment step.
+
 ## Horizon 0.26: per-computer parts
 
 Each of the eight cluster computers and both generic installers declares an
