@@ -4,6 +4,17 @@ Every authored user gains the final synchronization vector. li declares only Cod
 
 # Upgrades
 
+## Battery care on the three ThinkPads
+
+ouranos, tiger and zeus declare `BatteryCare.{ 75 80 30 }`: charging resumes
+below 75%, stops at 80%, and runs to full every 30 days, the values he let
+land on 13 November, kept until he names others. They replace battery-ctl's
+model-driven 75-80% window, which CriomOS's battery-care service retires.
+
+A Lojix carrying Horizon 0.19.0 (0.10.11) cannot read this definition. It
+lands on goldragon main only at h19y step 7, after production runs Lojix
+0.26 and before CriomOS's battery-care branch merges.
+
 ## Horizon 0.23.2: the pin moves, the data does not
 
 Goldragon composes with Horizon 0.23.2 (`334a4ee`). Horizon now builds on

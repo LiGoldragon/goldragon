@@ -85,6 +85,20 @@
             done
             touch "$out"
           '';
+          battery-care = pkgs.runCommand "goldragon-battery-care-check" {
+            nativeBuildInputs = [ artifact.horizonCli pkgs.jq ];
+          } ''
+            set -eu
+            for node in balboa mirror-alpha mirror-beta ouranos prometheus tiger vm-testing zeus live-install-graphical live-install-minimal; do
+              horizon-cli --node "$node" < ${artifact.horizonDefinitionPath} > "$node.json"
+              jq -e --arg node "$node" '
+                if ($node == "ouranos" or $node == "tiger" or $node == "zeus")
+                then .node.batteryCare == {resume: 75, limit: 80, fullEvery: 30} and .node.behavesAs.batteryCare == true
+                else (.node.batteryCare == null) and .node.behavesAs.batteryCare == false end
+              ' "$node.json"
+            done
+            touch "$out"
+          '';
           preferred-wired-internet = pkgs.runCommand "goldragon-preferred-wired-internet-check" {
             nativeBuildInputs = [ artifact.horizonCli pkgs.jq ];
           } ''
