@@ -1,0 +1,18 @@
+{
+  "target": {
+    "cluster": "goldragon",
+    "node": "ouranos",
+    "user": "li",
+    "uid": 1001,
+    "home": "/home/li",
+    "userManagerBus": "/run/user/1001/bus"
+  },
+  "bundle": {
+    "version": "0.177.0",
+    "path": "/nix/store/kinrcq3q0b0zaa2cax0ydrr8y44j444m-codex-shared-side-lane-0.177.0",
+    "narHash": "sha256-j9txC7cU/eVGL0bNiJDb4JuNV/ZjmBvkXzFoQxVPYsw=",
+    "planSha256": "8e8676b3fec43e7abbfc9ef7b1fbbdf2e99e611af67d9998b4f1eb55f6aa4ec7"
+  },
+  "receiptName": ".criomos-side-lane-install.json",
+  "actions": ["add", "remove"]
+}
