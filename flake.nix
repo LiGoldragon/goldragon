@@ -4,10 +4,8 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
-    horizon = {
-      url = "github:LiGoldragon/horizon-rs";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # Horizon builds on build-base and takes no nixpkgs input.
+    horizon.url = "github:LiGoldragon/horizon-rs";
 
     horizon-config = {
       url = "github:LiGoldragon/criomos-horizon-config";

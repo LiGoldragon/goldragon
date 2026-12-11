@@ -11,7 +11,7 @@ cluster-local nodes, users, domains, trust, and the explicit generic-node
 selection. Generic definitions live in the independent
 `criomos-horizon-config` producer.
 
-This flake pins Horizon `0.13.0`, the cluster-neutral external configuration,
+This flake pins Horizon `0.23.2`, the cluster-neutral external configuration,
 and Synchronizer `0.4.0`. Its two public outputs are:
 
 - `horizon-definition`: a derivation directory containing the canonical child

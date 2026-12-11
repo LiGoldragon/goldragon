@@ -4,6 +4,18 @@ Every authored user gains the final synchronization vector. li declares only Cod
 
 # Upgrades
 
+## Horizon 0.23.2: the pin moves, the data does not
+
+Goldragon composes with Horizon 0.23.2 (`334a4ee`). Horizon now builds on
+build-base and takes no nixpkgs input, so the flake no longer passes it one.
+
+The definition is unchanged, and composes byte for byte as it did under
+0.19.0, so a Lojix carrying Horizon 0.19.0 still reads it. Composition now
+refuses a node that declares MediaCenter twice. A definition that uses a
+variant added since 0.19.0 (Headroom, MemoryCeiling, BatteryCare,
+MediaCenter, NexusDevelopment) is submitted only once the running Lojix and
+its Signal contracts carry Horizon 0.23.1 or later: Lojix 0.26.1 or later.
+
 ## Horizon 0.16.0: the OpenCode testing owner, StableCodex
 
 Goldragon composes with Horizon 0.16.0.
