@@ -4,6 +4,13 @@ Every authored user gains the final synchronization vector. li declares only Cod
 
 # Upgrades
 
+## Horizon 0.27.1: known processor families
+
+The pinned hardware library names the AMD processor in the EVO-X2, the
+Rockchip processor in the Rock64 and the Broadcom processor in the Pi 3B.
+A contradictory processor declaration is now rejected; generic x86-64
+still makes no vendor claim. No goldragon machine declaration changes.
+
 ## Horizon 0.27: installed parts belong to the computer
 
 Only ouranos declares the AX211 Bluetooth part for which its previous metal
