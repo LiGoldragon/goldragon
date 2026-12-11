@@ -31,6 +31,7 @@
             horizonCompose = horizon.packages.${system}.horizon-compose;
             configuration = "${horizon-config}/horizon-configuration.datom";
             cluster = ./cluster-definition.datom;
+            hardwareLibrary = "${horizon}/lib/data/hardware-library.datom";
           };
           horizonDefinitionPath = horizon-config.lib.horizonDefinitionPath horizonDefinition;
           synchronizerConfiguration = pkgs.runCommand "goldragon-synchronizer.datom" { } ''

@@ -102,11 +102,11 @@
         "base": "base"
       },
       "locked": {
-        "lastModified": 1796962621,
-        "narHash": "sha256-WXehDzh7x4w34e8DSWeBTW7l/tyq4sgXi5R9Rjx4J6w=",
+        "lastModified": 1796968143,
+        "narHash": "sha256-s/vrKIYHn8PZO8wbSafjPExxnuHY3wH5JwhfjHE9GIo=",
         "owner": "LiGoldragon",
         "repo": "horizon-rs",
-        "rev": "df4e4f5dec492496e901cd2c802f21878807a553",
+        "rev": "e53fd406438e0a8b979a232807092e6a08a4a1e0",
         "type": "github"
       },
       "original": {
@@ -122,11 +122,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796967228,
-        "narHash": "sha256-SnywcmrRtGZHKkFKnN0uXKneeNHXZJGjcNgFjqnvZd4=",
+        "lastModified": 1796968298,
+        "narHash": "sha256-QqD2EoyKVH33EvtYlJAferCfTe5VyBNlNa0ZXURbOZU=",
         "owner": "LiGoldragon",
         "repo": "criomos-horizon-config",
-        "rev": "bc8f5a9fb3a7664141148fe3f9e16228da1498e1",
+        "rev": "109b20c4fb1e29c656b70ba6ffded669935ca9af",
         "type": "github"
       },
       "original": {
