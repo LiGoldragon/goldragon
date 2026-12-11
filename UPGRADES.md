@@ -4,6 +4,17 @@ Every authored user gains the final synchronization vector. li declares only Cod
 
 # Upgrades
 
+## Horizon 0.26: per-computer parts
+
+Each of the eight cluster computers and both generic installers declares an
+empty additional-parts vector. Model catalogue parts still apply. An empty
+vector is not evidence for or against an attached capture device. Only
+ouranos retains its declared resume target and swap-file offset (139919360).
+
+This definition requires the 0.26 hardware library and composer together with
+the reader that carries them. The preceding 0.25 branch was never deployed.
+Do not submit this definition to a 0.24 reader or merge it at h19y.
+
 ## Battery care on the three ThinkPads
 
 ouranos, tiger and zeus declare `BatteryCare.{ 75 80 30 }`: charging resumes
