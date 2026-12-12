@@ -102,11 +102,11 @@
         "base": "base"
       },
       "locked": {
-        "lastModified": 1796957169,
-        "narHash": "sha256-JU9nnQ3hm7TyEvhWIO3ww8ZV2ZEsGwq7ZZe8QFsWbVk=",
+        "lastModified": 1797101950,
+        "narHash": "sha256-5mqXr1Jn8bolrkXqmuEEvZDA04EDsDgwBzq7D4r8mws=",
         "owner": "LiGoldragon",
         "repo": "horizon-rs",
-        "rev": "334a4eee961df8b70fe39b1854064055aaf11fbb",
+        "rev": "983976d40728089e809966a659a8ea37f166dabd",
         "type": "github"
       },
       "original": {
