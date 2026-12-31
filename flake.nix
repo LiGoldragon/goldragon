@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     # Horizon builds on build-base and takes no nixpkgs input.
-    horizon.url = "github:LiGoldragon/horizon-rs/release/0.23";
+    horizon.url = "github:LiGoldragon/horizon-rs/hardware-readers-k9xf";
 
     horizon-config = {
       url = "github:LiGoldragon/criomos-horizon-config";
