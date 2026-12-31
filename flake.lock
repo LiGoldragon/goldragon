@@ -102,16 +102,16 @@
         "base": "base"
       },
       "locked": {
-        "lastModified": 1798425161,
-        "narHash": "sha256-gqH5LZC6p70PRQMG0tkAgnYOHuFhOeIKTFtDUqEy9DM=",
+        "lastModified": 1798684443,
+        "narHash": "sha256-XTRqnSkN8x5+s4t6GHSMNT0zDD5PxkjiNLYmPL7bV/8=",
         "owner": "LiGoldragon",
         "repo": "horizon-rs",
-        "rev": "18b0880886fcdb7f9b5a55fc4fc24e627fbcf6ce",
+        "rev": "337124d9cb0f85ca468294cb8a097cd9b6bb7b2c",
         "type": "github"
       },
       "original": {
         "owner": "LiGoldragon",
-        "ref": "local-mounts-prgr-faa567",
+        "ref": "hardware-readers-k9xf",
         "repo": "horizon-rs",
         "type": "github"
       }
@@ -123,16 +123,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1798425233,
-        "narHash": "sha256-XbJYXWuHPCdpnwTFLlrSQwn5SkDBMYVsX3qxn4Mz7yY=",
+        "lastModified": 1798695850,
+        "narHash": "sha256-gIElbaiiQtBnnZZ+JCrs4inA1HSsfNNdsPjUWqc8DYs=",
         "owner": "LiGoldragon",
         "repo": "criomos-horizon-config",
-        "rev": "2e15ee8c6c0ff5a5cf98a3ad50587b3595e6c4ca",
+        "rev": "2a861155a47bff125057bf75e2f4ea191a0a94a0",
         "type": "github"
       },
       "original": {
         "owner": "LiGoldragon",
-        "ref": "config-prgr-faa567",
+        "ref": "hardware-table-1jj4",
         "repo": "criomos-horizon-config",
         "type": "github"
       }
